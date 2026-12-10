@@ -55,7 +55,7 @@
   }
 
   // Primera interacción del visitante → arranca (solo si no la silenció)
-  var eventos = ['pointerup', 'click', 'keydown', 'touchend'];
+  var eventos = ['pointerdown', 'mousedown', 'pointerup', 'click', 'keydown', 'touchend'];
   function alGesto(e) {
     if (btn.contains(e.target)) return;   // el botón se encarga solo
     if (!quiere || !audio.paused) { desarmarGesto(); return; }
